@@ -587,7 +587,14 @@
       "peak": 283,
       "note": "",
       "source": "auto"
+    },
+    {
+      "date": "2026-12-01",
+      "count": 283,
+      "peak": 283,
+      "note": "",
+      "source": "auto"
     }
   ],
-  "updatedAt": "2026-11-30 23:00"
+  "updatedAt": "2026-12-01 00:00"
 }
